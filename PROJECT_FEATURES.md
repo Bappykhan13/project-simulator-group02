@@ -1,2 +1,2 @@
 #Implimented Features
-T-2 Software is fun
+We are doing mecup lab
